@@ -1,11 +1,11 @@
 {
-  "version": "0.9.2-test",
+  "version": "0.9.2-test.2",
   "files": [
     {
       "path": "downloaded.txt",
-      "size": 40,
-      "sha256": "bd152526b37f72ccab9e96773f563d4327e09f51c9268ede59c6ba5a472a908c",
-      "url": "https://raw.githubusercontent.com/2024zxcv008-png/ContraClassicOnline/32a66a75e01df15b0ab86d45833ff312c96913e2/update-test/test.txt"
+      "size": 50,
+      "sha256": "2ee3b491063e839c928e64095ddcf1d218619632f8b42d6c6dbdf9dc32bec4d4",
+      "url": "https://raw.githubusercontent.com/2024zxcv008-png/ContraClassicOnline/8d8d903513128e6de05a5b619e9203696cfa42d5/update-test/test-build2.txt"
     }
   ]
 }
