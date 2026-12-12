@@ -1,0 +1,1051 @@
+{
+    "files":  [
+                  {
+                      "path":  "!!!Contra_Classic_Patch2.ctr",
+                      "sha256":  "1399536ECCDD3D79A0F974AA5057FCC659DC8AE8CF29C482B2A54AC7D88AD70D",
+                      "size":  6361188
+                  },
+                  {
+                      "path":  "!!Contra_Classic_FunnyGenPics.ctr",
+                      "sha256":  "44696A6ACD2E6209AF002C98C822EF9473235E7EF89810CABDC44EB3BC220107",
+                      "size":  14681635
+                  },
+                  {
+                      "path":  "!!Contra_Classic_Patch1.ctr",
+                      "sha256":  "C7BFD39C49E5A65FB7E24D933CA46364CE02658DF24D455F321CA942618A5416",
+                      "size":  2192495
+                  },
+                  {
+                      "path":  "!Contra_Classic.big",
+                      "sha256":  "6C3D3F92F88ED08415BAD5A35A3CB5D64D717165B94D945ED9A7887C898575AB",
+                      "size":  345803577
+                  },
+                  {
+                      "path":  "!Contra_Classic_EN.ctr",
+                      "sha256":  "652CD8A1BAC52C60611BA16A1511B20B19302472457EF8333DD2BC6E5E38F556",
+                      "size":  527637
+                  },
+                  {
+                      "path":  "!Contra_Classic_ENVO.ctr",
+                      "sha256":  "825CB9DA9A2DFB78B9FF749DE3733619497D875565C82F8B1F2C80009A156BDA",
+                      "size":  6513434
+                  },
+                  {
+                      "path":  "!Contra_Classic_GameData.big",
+                      "sha256":  "405E1C31572C495A671F912310C1F7E2507215EC17B81F9A1B4B1D9E4959893A",
+                      "size":  20764
+                  },
+                  {
+                      "path":  "!Contra_Classic_NewMusic.ctr",
+                      "sha256":  "53A30059F7EA38E18342FF2DC4A417D5F2523E456A12606BBCE1A9D195C6F20F",
+                      "size":  211211861
+                  },
+                  {
+                      "path":  "!Contra_Classic_RU.big",
+                      "sha256":  "0B05801A7DCF14D5E1B1005CACBA87912177A8F742B0983F19615B5700EA34FC",
+                      "size":  538154
+                  },
+                  {
+                      "path":  "!Contra_Classic_RUVO.big",
+                      "sha256":  "4939A9559F6465A5A0CF0ADB7EECF19A7DE5064FF60F5E42BB0A7DDD16B5535F",
+                      "size":  307283737
+                  },
+                  {
+                      "path":  "00000000.016",
+                      "sha256":  "A85138EDC09CD8C51B337674999B9CEA16EF1A25259C7F4F7810EDB3ADD55A0B",
+                      "size":  153720
+                  },
+                  {
+                      "path":  "00000000.256",
+                      "sha256":  "0B348988EB0E44C29FAB666BE5E0A5480D528A384A31AAAA183DCC4F2716DF9E",
+                      "size":  308276
+                  },
+                  {
+                      "path":  "00RussianZH.big",
+                      "sha256":  "0285FFC84B54811307916EF97020F222EB431BB49C639ABC79745F0B26F32BD9",
+                      "size":  22028173
+                  },
+                  {
+                      "path":  "ariag.ttf",
+                      "sha256":  "2B4E1AC3CE1C3436DDA16C37D68C37C7E72411A71795FA8C4C5EF8281AD2DBBB",
+                      "size":  222472
+                  },
+                  {
+                      "path":  "AudioEnglishZH.big",
+                      "sha256":  "2669F364669999F1F8521CD64543E1D674971C335835670BD306DA6A3737B646",
+                      "size":  34013826
+                  },
+                  {
+                      "path":  "AudioZH.big",
+                      "sha256":  "6FBD05E43491BFD5F56C9250C3F9C30FC3061CD5867CB912C46486FC78F5E8C7",
+                      "size":  23965542
+                  },
+                  {
+                      "path":  "BINKW32.DLL",
+                      "sha256":  "892A51C4056EFCB22297A3B44A3491E3F5888F28B08ED1B17030F24ACFFEDB44",
+                      "size":  358963
+                  },
+                  {
+                      "path":  "Contra_Classic.ico",
+                      "sha256":  "74524EA3666226B6CB3F1E72A3CA36A301439B31F659C6DACE56D24CA863E4BA",
+                      "size":  9662
+                  },
+                  {
+                      "path":  "Contra_readme.txt",
+                      "sha256":  "C739DB1CB39D07B5FB1D0C769C0513BD53D85DADBFDB09A9976EA6FA1B716089",
+                      "size":  85390
+                  },
+                  {
+                      "path":  "crashpad_handler.exe",
+                      "sha256":  "E0B03E634669EF12A926F31C70938A31FBA91B14096359D230118BB15E6445B5",
+                      "size":  629248
+                  },
+                  {
+                      "path":  "d3d8.cfg",
+                      "sha256":  "0974AF9C75DCB83EF92A57F6641D8F74DE102F29B229F38CD3DC825CB27C390F",
+                      "size":  55
+                  },
+                  {
+                      "path":  "d3d8.dll",
+                      "sha256":  "BE5276180D04B3DE9ABD20AEAF2C1F65A2B65C800233CE49D5E77F1AB42441F7",
+                      "size":  3843584
+                  },
+                  {
+                      "path":  "discord-rpc.dll",
+                      "sha256":  "EF7404768C7183BDCE9E46666A121A89B77BE40060D0AEA4D67804CF0E5CE6D8",
+                      "size":  307720
+                  },
+                  {
+                      "path":  "DrvMgt.dll",
+                      "sha256":  "CBAE2EE6166028BCD26768E0AB375E29B007B06208291347CD80C0E676CA4570",
+                      "size":  41472
+                  },
+                  {
+                      "path":  "EnglishZH.big",
+                      "sha256":  "D3904216AC210A363D9E0E46980C6EF70232046BA713EA137E8A87CBD57A32D6",
+                      "size":  80472928
+                  },
+                  {
+                      "path":  "generals.ctr",
+                      "sha256":  "4EA7E86BAFFBC94946F6E2F89F698812159B34B89876822DE329AF19BC28C887",
+                      "size":  6480431
+                  },
+                  {
+                      "path":  "Generals.dat",
+                      "sha256":  "2FB113E18FA5FF72885C5C9A94D95B3CE739088CEA95582096B93C9FF3A0B6E4",
+                      "size":  56
+                  },
+                  {
+                      "path":  "Generals.ico",
+                      "sha256":  "DABD138C378C1DEA55F3019420682789A68F4FC515CFA37C6CD665D8E413E504",
+                      "size":  21630
+                  },
+                  {
+                      "path":  "generals.lcf",
+                      "sha256":  "9B30CC82856514F1AF345701F317B84481A6FA877751E7CD71FD5E60C462A790",
+                      "size":  267
+                  },
+                  {
+                      "path":  "GeneralsOnlineZH.exe",
+                      "sha256":  "D6571E0BFFE3023C0302E37EF91D7DE86024AF0EADE2FDB3863A20A063BEFA0C",
+                      "size":  14427648
+                  },
+                  {
+                      "path":  "GeneralsZH.ico",
+                      "sha256":  "DABD138C378C1DEA55F3019420682789A68F4FC515CFA37C6CD665D8E413E504",
+                      "size":  21630
+                  },
+                  {
+                      "path":  "GensecZH.big",
+                      "sha256":  "AC2AAF5536A2F748DC99178AA431280F26D9D85179E6C2ABEDF5ADFABC971B15",
+                      "size":  787464
+                  },
+                  {
+                      "path":  "GenToolUpdater.exe",
+                      "sha256":  "7525300BA52717B771E99F012B5CD7C63E36CA03B0AF68D839252EEC9DC8394F",
+                      "size":  1555968
+                  },
+                  {
+                      "path":  "INIZH.big",
+                      "sha256":  "1A6D41A7A2CB31E67AD2F868ACA9264AD069C275E0074F8A0D970A336071E9A0",
+                      "size":  18764687
+                  },
+                  {
+                      "path":  "langdata.dat",
+                      "sha256":  "B964985085AF30FF170D25CDBF97A000DB1F52D99E9E4CDA293A7761CC5A2616",
+                      "size":  25398
+                  },
+                  {
+                      "path":  "Launcher.txt",
+                      "sha256":  "8AADC18DC84587CDEA6DCA1B75A71BE3836B0A3DD2259D39C4FF38F57E91D551",
+                      "size":  13028
+                  },
+                  {
+                      "path":  "MapsZH.big",
+                      "sha256":  "35CC8947F34F363D69F5045B9AC65F6EE164B8D5A382A1F7AF213DBC2A744B96",
+                      "size":  39749312
+                  },
+                  {
+                      "path":  "mss32.dll",
+                      "sha256":  "441B290E7DC6334EB5023CD9B7937739298FDD66C104D4C96E5EDCF642AE912D",
+                      "size":  349696
+                  },
+                  {
+                      "path":  "Music.big",
+                      "sha256":  "3F2AF9C6DCC2B35852556BDC020C95E43C2F43127C50DBFF018E12A2BED6116F",
+                      "size":  786724
+                  },
+                  {
+                      "path":  "MusicZH.big",
+                      "sha256":  "5AA7B8408E5CF61FD53633F6E6310C76D79E74D75DD3286B6E9B9C718D9C5B5E",
+                      "size":  34741916
+                  },
+                  {
+                      "path":  "P2XDLL.DLL",
+                      "sha256":  "15DAD960F53BA3238564A10678B993DDBE9964B4C5033D905337E0BFB79039D2",
+                      "size":  519168
+                  },
+                  {
+                      "path":  "patchget.dat",
+                      "sha256":  "FD84C2CE09D574653ADE6AAE0081B3EA033B230E5E841D6C45FD98D10D47A9F7",
+                      "size":  122880
+                  },
+                  {
+                      "path":  "patchw32.dll",
+                      "sha256":  "0EC6E25234AD74489EB1890D4DE57BB6140BB8196BDC4A5DCAC90DD9D16EB2DD",
+                      "size":  185344
+                  },
+                  {
+                      "path":  "PatchZH.big",
+                      "sha256":  "450276FBABD19F79DC0143F70FE755E44A99B22C552BC00C5854FC810E615722",
+                      "size":  118822
+                  },
+                  {
+                      "path":  "SECDRV.SYS",
+                      "sha256":  "4ED103BD45ECE4D2B6029C36D0E209C8A6F1C34E0F72B01553742773CB1F43A1",
+                      "size":  12400
+                  },
+                  {
+                      "path":  "ShadersZH.big",
+                      "sha256":  "6246A6906F93261669C8C19E021C8D3484A6F7449BD5E253C8E998C1A9D31D6E",
+                      "size":  996
+                  },
+                  {
+                      "path":  "SpeechEnglishZH.big",
+                      "sha256":  "2EEBDA3A1D874DCBE66F6C90E5FCBE8A389E1E4F9D7E47E19554B844D2624859",
+                      "size":  120408329
+                  },
+                  {
+                      "path":  "SpeechZH.big",
+                      "sha256":  "4498097A3C294BC638E72E09E967BB417B0C9B171B4EEE95E2C6C0BFFEF68FA2",
+                      "size":  6174552
+                  },
+                  {
+                      "path":  "TerrainZH.big",
+                      "sha256":  "501EF71D12E7A1398800231F2526D47E8E583607F843A2EBCB0C622E26FC73B3",
+                      "size":  8660432
+                  },
+                  {
+                      "path":  "TexturesZH.big",
+                      "sha256":  "AA975400ABD70E45E13EACF4AB22505EA322941DFC492097C68245CD35D4B791",
+                      "size":  222753036
+                  },
+                  {
+                      "path":  "W3DEnglishZH.big",
+                      "sha256":  "F5D164D1E294F26744E2B87ECFBE13E68AFFAF5CEB4CF12F43005BEB8F54DEFD",
+                      "size":  2696872
+                  },
+                  {
+                      "path":  "W3DZH.big",
+                      "sha256":  "E308C3AEB49D023FFD98B50400F24643A782A68AC4D2E53171C17FC45D73FDC6",
+                      "size":  189741064
+                  },
+                  {
+                      "path":  "WindowZH.big",
+                      "sha256":  "68B519F28D012CD297FAE2663D431A4B0E6E416AA7BB1A57A79E5500EBCC14B4",
+                      "size":  8493653
+                  },
+                  {
+                      "path":  "Data/Cursors/sccattack.ani",
+                      "sha256":  "FA13992A0603390B0C8FA4200CFCA7EE9EB0744CB55B87F49AEBEE55E5711216",
+                      "size":  6398
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCAttack_S.ani",
+                      "sha256":  "8E1A57BD031BC8565775F78A162EB0B2F81444D464466E57D43838A116B38AB2",
+                      "size":  1666
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCAttMov.ani",
+                      "sha256":  "C6B2AC92C9D8D8A15BD411DC3E3CF6E276B081CEF20035CA82647F0168085714",
+                      "size":  5644
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCAttMov_S.ani",
+                      "sha256":  "B9C38E1C1A9294B3AFCD029162A79BBBFC285770B5E1FF82998A604755AD7E19",
+                      "size":  1670
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCCashHack.ani",
+                      "sha256":  "B41565B664457A00D87EFBD24B5681155967620DF5AE64A54D28AA9780279385",
+                      "size":  7896
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCEnter.ani",
+                      "sha256":  "037AB0691BEBF9B4A985D194D0619E9FEFA0330A07D4C85BB5047C26D10C5787",
+                      "size":  2440
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCEnter_S.ani",
+                      "sha256":  "858479B74FAFD998F1496B69EDF2E44245A0C2F8BC8DC6C7ECB9B90D62C7370F",
+                      "size":  2446
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCExit.ani",
+                      "sha256":  "590D419191EC781D97FA7E375498EB99270EECCF8D9EE75BB5C3C67E9DCB620A",
+                      "size":  2436
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCFriendly.ani",
+                      "sha256":  "F7B424AFB5575067FFFE02CF1AFDEB53F62F81EE85A12D581E2A76B5AB418652",
+                      "size":  6344
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCFriendly_S.ani",
+                      "sha256":  "488B83907F2B12C35D1E3D688A3564ACD309D4F2AFA1185CADE157AEE40FC238",
+                      "size":  6358
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCGuard.ani",
+                      "sha256":  "FA8C51B348106C3EDE587FC0A13DEB63AA54A5DB38CE8F582F03B761D57F6150",
+                      "size":  1616
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCHeal.ani",
+                      "sha256":  "32997E09311A684687AB8A339D63D3F075EAB98DEF7E8E0C47B4519B9763A695",
+                      "size":  2478
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCHostile.ani",
+                      "sha256":  "78133602F6B1ECEB6257895E9EAEADEB07DDBC9E969F6AC69B6BCBE16B5244ED",
+                      "size":  3270
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCHostile2.ani",
+                      "sha256":  "69A82C2F23D5608F039CE47CDE2FE955EC1E4DC9971082EF2C24035F04D0738C",
+                      "size":  8634
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCHostile3.ani",
+                      "sha256":  "B86C5BE45DBF421172DE0D12F4F1B237CE1844AD67CE614620490D60A5CBC5B5",
+                      "size":  25792
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCHostile_S.ani",
+                      "sha256":  "73F2FB4C8871AFBAA49D6A5CBD34C53E4F29CEAD68F571D7AAB5A5B406C893EA",
+                      "size":  1674
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCKnifeAttack.ani",
+                      "sha256":  "922BA292078BE4B9F697450BCF68E23B6BCD9344F433B64641C856F15CC040A1",
+                      "size":  3966
+                  },
+                  {
+                      "path":  "Data/Cursors/sccmove.ani",
+                      "sha256":  "EDCC9A98A24E0E21BD89E45DB2FCDF04C5D3AC359616DB96EA6C33407DF04C82",
+                      "size":  5638
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCMove_S.ani",
+                      "sha256":  "0A60C8F9B6DA230767F10275CA97A57347D65A39468F953DB122E0F93B07793C",
+                      "size":  1664
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCNoAction.ani",
+                      "sha256":  "116F51BD9073187B7B2FBA0CE08BBE3417CD5DAACEC7B2AF6B78A60AFD07D6FF",
+                      "size":  886
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCNoAction_S.ani",
+                      "sha256":  "2CFA77A51EB15AB54359C13C27B926D7B0F948F2C91D4A1928D139D70CEACB02",
+                      "size":  892
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCNoBomb.ani",
+                      "sha256":  "03E4CD887AB8283A8594B4AE54C0F73B159DCE2EBF2DF069923531DE89BE0D7A",
+                      "size":  886
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCNoEntry.ani",
+                      "sha256":  "AB8FED4BF8BF5BF6FF8E79A40BC89AFE9C6BC7C13E2B1F5577506BB48D017803",
+                      "size":  1676
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCNoEntry_S.ani",
+                      "sha256":  "2B76BE67E3D75D0CC428EFB1563C08C0A6F717D95FFDEB1696C70BA446C92C09",
+                      "size":  1682
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCNoKnife.ani",
+                      "sha256":  "49D8A05655D9AF4BF5C6AB3C7F15E2C86DC1037CC2C016C093D22EADA35D75F0",
+                      "size":  886
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCOutrange.ani",
+                      "sha256":  "8539C4A441775DD7CCF5C1FAF0CB79FDD5FB6C6797F7D7D3CA98768348429741",
+                      "size":  16460
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCPlace.ani",
+                      "sha256":  "A149AC8F358C82B6FD89E2E3FEF32B6B1D11ADCFD846C3560FD388D75C166E0B",
+                      "size":  1680
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCPlaceBeacon.ani",
+                      "sha256":  "D32B4336CBE21101CB872FE9E650F0CAD9C77F86FDC26286484448C3FC00B8A6",
+                      "size":  7078
+                  },
+                  {
+                      "path":  "Data/Cursors/sccpointer.ani",
+                      "sha256":  "AD3829B3E6262F8881AD2A3DDC90E7ADD848CA5B6BB8FDA76FACD6EA3A98DF00",
+                      "size":  884
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCRallyPnt.ani",
+                      "sha256":  "9D15DEF280AE76CC3AFF9F5AE61547F035B9841ED42E647D13D4CAE596A2065D",
+                      "size":  4064
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCRallyPnt_S.ani",
+                      "sha256":  "CFB1CD7BAED30B94D5B47A659296738376CAFEB4DC492DDA6B2C9E5DE534D1B9",
+                      "size":  1668
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCRemoteChg.ani",
+                      "sha256":  "D60B49AC06AE56B56FC03E6CBBF6D1BDBF0BC66EAACEC621D7CD0CAFFD300D6D",
+                      "size":  9412
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCRepair.ani",
+                      "sha256":  "BAAAA22FB2B331660321833659967D8D057CB50AB31CD2B927459FF0C548ECB6",
+                      "size":  5640
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCResumeC.ani",
+                      "sha256":  "CEA73EA5CF0DC34D8299D42EC965EAF2C98A7A501AB1BD5599407F3AF91F7E85",
+                      "size":  17970
+                  },
+                  {
+                      "path":  "Data/Cursors/sccscroll0.ani",
+                      "sha256":  "0560079FE4782AC89942EB45E94DE7011EB1F4EBB39230890E4917D612BC5D01",
+                      "size":  888
+                  },
+                  {
+                      "path":  "Data/Cursors/sccscroll1.ani",
+                      "sha256":  "C48C8691866637E0FA9FC98BB40E2D8240370B4CAFD7B767C1595B58789EB06C",
+                      "size":  888
+                  },
+                  {
+                      "path":  "Data/Cursors/sccscroll2.ani",
+                      "sha256":  "E62FE7DA074898004EE7EF81626830FA94332B3A9D4FE8987E948CEA0E2AC1F9",
+                      "size":  888
+                  },
+                  {
+                      "path":  "Data/Cursors/sccscroll3.ani",
+                      "sha256":  "F9C2A000C946A6F6BB420D9671C9BA21A9FC14821A5692A5F2E5B4755FDEBB8D",
+                      "size":  888
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCScroll4.ani",
+                      "sha256":  "EC77136C9768CA3C50216AE92269AA5FAE4F29197A13A355C6F92FCF53ECB279",
+                      "size":  888
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCScroll5.ani",
+                      "sha256":  "2CCB9140E23FAF6CC98560E545A54B83EFCE54DD1BFB01EA84119732D0F04433",
+                      "size":  888
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCScroll6.ani",
+                      "sha256":  "46186F3E8E9243EDDA6E0BAF00E0A0FCAAF5E5D9B4D4531BF13393FDDA67ACC9",
+                      "size":  888
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCScroll7.ani",
+                      "sha256":  "00904CEEC2DE7E828C1A5FBE224B1EBF6CB19543F3D24381B64D4329A510E46B",
+                      "size":  888
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCSDIUplink.ani",
+                      "sha256":  "11DE6FAD707DF80023F91C011569DE86705B2770CD1DF5BB0394481BF5794FB5",
+                      "size":  16460
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCSelect.ani",
+                      "sha256":  "42840130F31FA90C880BA2855FECFF0C4A1CD3E903E6EEA862AB95B8DC876427",
+                      "size":  6388
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCSell.ani",
+                      "sha256":  "3A9DCADEF511AD9A2DD1CA9B31EAC33A7AA58B652554CD1D18C628C87FAB1A4D",
+                      "size":  1672
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCSniper.ani",
+                      "sha256":  "258CE022AA05087BD0772484D3ACEFF49B9BEB532CD8A8D524F9EB97BE57DE80",
+                      "size":  15636
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCSpyDrone.ani",
+                      "sha256":  "6A4302A4A897D6DED38EE0216BC45975406D40A73270EED12D13CB73C868BA34",
+                      "size":  1632
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCStop.ani",
+                      "sha256":  "EBD5C2968465F5E3898D38D3A737F2BDA387BE6BE6EE246712A5081D703150A1",
+                      "size":  882
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCTimedChg.ani",
+                      "sha256":  "727C0863496E777929A86425FCC849E7041B77E3209151F566FE233BF8A2BCE6",
+                      "size":  8634
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCTNTAttack.ani",
+                      "sha256":  "E5C03A381C120E26D04C5C7495C88BF43224F51D89E9CA9D7DEA84A5903285FD",
+                      "size":  4744
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCWaypoint.ani",
+                      "sha256":  "6335FDEBAA2CE98E17FEC156D75FF9B089AB0F42B70170E5F18383ABC73F1E88",
+                      "size":  1676
+                  },
+                  {
+                      "path":  "Data/Cursors/SCCWaypoint_S.ani",
+                      "sha256":  "1C585E4C98E05AD6FA916F6D496DCAC8673EE651A8CD6743319850E3D14BD4BC",
+                      "size":  1682
+                  },
+                  {
+                      "path":  "Data/English/Movies/Comp_AirGen_000.bik",
+                      "sha256":  "2D40193202EB94C4B61D504541E914453C72734AB69777F8805C900607D9B44E",
+                      "size":  346496
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_airgen_inv_000.bik",
+                      "sha256":  "33CD17E0E6C078C3E976D8720DCF3774A6D26E302253CD696BCDDF11DCB7CE1B",
+                      "size":  108096
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_bossgen_000.bik",
+                      "sha256":  "B63CE10970241319D75DC5814191F7878D7FF2DC6431D185C7A5DD24A2B44A02",
+                      "size":  217364
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_bossgen_inv_000.bik",
+                      "sha256":  "ED6D00E767903A104135192B5AF5843DD2B79A6F4CE46226EEB31D05561084B8",
+                      "size":  217304
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_demolgen_000.bik",
+                      "sha256":  "1F1CFEAB348211DEAB186B40E9865AF2F8C5C1535D49207BDE1EF29F17A8EDB5",
+                      "size":  216624
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_demolgen_inv_000.bik",
+                      "sha256":  "26B91009A3797CEF2CACCD83247C412A5DEBE84867E87EEB7B7ECCAEAFFA7B92",
+                      "size":  216656
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_infantrygen_000.bik",
+                      "sha256":  "D4DDE51644D5D652129E350904B08A6FEE3A1135C44477E4C65B27B0D64034C6",
+                      "size":  217684
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_infantrygen_inv_000.bik",
+                      "sha256":  "A9674FD3FFF246F7CCDFCD5A57A2F65BBEC6DD9D4CD6E59038A720631CC73A50",
+                      "size":  217580
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_lasergen_000.bik",
+                      "sha256":  "A0C0F00702242B243FBA8EB0AA2348BDB5FD6848E7E970D95E26128D7915ADB2",
+                      "size":  217428
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_lasergen_inv_000.bik",
+                      "sha256":  "0CB85D6FECA002303357D9BE88DA9E2FBD0677ABB6DAB66617E1DC75E5D5A454",
+                      "size":  108376
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_nukegen_000.bik",
+                      "sha256":  "A7A4E72DEBC4DF95DA1023AE19F3F93BF3A5DDC9B85AC4A92903718790DC2F3C",
+                      "size":  217668
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_nukegen_inv_000.bik",
+                      "sha256":  "7B5BF10839007055762541E7C9C247F912828E7FA17C26782D6809BE3F2FD994",
+                      "size":  217668
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_stealthgen_000.bik",
+                      "sha256":  "D5FE578C60BB8B9455EC6F2A57B9F9BBAA3B5E64F0669C3F7DD27D2EBA0611BE",
+                      "size":  216552
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_stealthgen_inv_000.bik",
+                      "sha256":  "C2D2112CE7791F9124FD4BA5A91C3DE91BEA342A359B24F79923D3A3FED1D090",
+                      "size":  216616
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_supergen_000.bik",
+                      "sha256":  "77D3AEADF1F18AE65E5879F04629D7E3E0A9AC8384EAF2FE03DA049722C50AB4",
+                      "size":  217776
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_supergen_inv_000.bik",
+                      "sha256":  "7A9AD488DA3131C7730CD7460D2F82C1F6B05E5F41CE174E8DD962BBD0A57B8C",
+                      "size":  217600
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_tankgen_000.bik",
+                      "sha256":  "FA076401E1CBAEEF336A389B9979998C70C4809DAB430D56F8A1ED1897DB14AF",
+                      "size":  217616
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_tankgen_inv_000.bik",
+                      "sha256":  "6EC546BBB9803A550166AF0DF326E9343D03A6D20399DAFBDF479D00DEE8ACD5",
+                      "size":  217604
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_thraxgen_000.bik",
+                      "sha256":  "44654CDE2E85737EC34D5180BD269D722046E06185E42FFA5251EE221CE87583",
+                      "size":  216668
+                  },
+                  {
+                      "path":  "Data/English/Movies/comp_thraxgen_inv_000.bik",
+                      "sha256":  "41249EBDD9D910930A58623F4203B460E0A4440E3FC6644588804A65C13DA39C",
+                      "size":  216628
+                  },
+                  {
+                      "path":  "Data/English/Movies/EA_LOGO.BIK",
+                      "sha256":  "F8BEB9CBC902CDD90F94563DF1246D4DF5769F8335A2DCC1F85916D446E3A8C0",
+                      "size":  1480980
+                  },
+                  {
+                      "path":  "Data/English/Movies/EA_LOGO640.BIK",
+                      "sha256":  "F8BEB9CBC902CDD90F94563DF1246D4DF5769F8335A2DCC1F85916D446E3A8C0",
+                      "size":  1480980
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_china01_0.bik",
+                      "sha256":  "36CB92994C84EC6116676D6FA98540167350788735FEA83D1A52297F493E122F",
+                      "size":  13369588
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_china02_0.bik",
+                      "sha256":  "4A59E489DEE8F5757CB838BB657066FC78180BCC73855688A0FFB66963E8D115",
+                      "size":  9504508
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_china03_0.bik",
+                      "sha256":  "415540A4BBA93A7EE591E0A6193525AA3F2486BEBBAF23B585ABF6C540F311B6",
+                      "size":  10833736
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_china04_0.bik",
+                      "sha256":  "1EE33DF483A4A7CCB7A394AAC236821FD6D87683985FDE8F92F5963C0EB93809",
+                      "size":  12032824
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_china05_0.bik",
+                      "sha256":  "DD1A7940A50D727523E04094711A8D3909E04A88651248B05214C4618BA34CAA",
+                      "size":  11721572
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_gla01_0.bik",
+                      "sha256":  "4C9BB7F0AB53221B0960A4F010A2798A66F1274E778BAF11737514D53091184C",
+                      "size":  11132604
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_gla02_0.bik",
+                      "sha256":  "04AE07F807CD1B28DCF173D20D7A536489D28ED5883879D2BFEE34AF48CAE98E",
+                      "size":  10134352
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_gla03_0.bik",
+                      "sha256":  "CBCC0BC59A9B6D369D57E9328057BF19D6C97118D2816F1E06B66A140776EE10",
+                      "size":  11095976
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_gla04_0.bik",
+                      "sha256":  "F86C380B14A270B5874D78BB3BE83DCC94A1929E02B961933AE588C0DFA0333E",
+                      "size":  9507264
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_gla05_0.bik",
+                      "sha256":  "93FE998205AE563B52206BB7A6CDD1B8D0036E3BCB701F1B74D743F80E981DFB",
+                      "size":  13314940
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_usa01_0.bik",
+                      "sha256":  "9718A1148A1C9EC81D2D3A6939F824DF22E41F435D2505CD689DD70B3523385A",
+                      "size":  16699304
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_usa02_0.bik",
+                      "sha256":  "9832375EB927161AB12A07342101807C103785A16D873C5773354116DA1C214D",
+                      "size":  11573232
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_usa03_0.bik",
+                      "sha256":  "3EC2904EB8B80A7B45379ED937C2F7BF7B0B77BE2CDE11EC2D42D8082E1AE616",
+                      "size":  9978784
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_usa04_0.bik",
+                      "sha256":  "96CD6CF8386C621AA316CCAE3EEA956B88FB563B7A868F22C77AE64A37D2F33B",
+                      "size":  11682032
+                  },
+                  {
+                      "path":  "Data/English/Movies/md_usa05_0.bik",
+                      "sha256":  "4741E4F5D0B2986830E22A717DA9139E0D8E097D6BF99E872812559701DC716B",
+                      "size":  14546120
+                  },
+                  {
+                      "path":  "Data/English/Movies/sizzle_review.bik",
+                      "sha256":  "5FAA3D84CC3F16D9346EFD1BE441A00A56D58DEFE0BF9FB2AD5559E26B8537C8",
+                      "size":  17991000
+                  },
+                  {
+                      "path":  "Data/English/Movies/sizzle_review640.bik",
+                      "sha256":  "57CAF1FB239AE9ADF7610AAE63B24A7EBCDCF7EF6781B7936F303F1B5119FAB0",
+                      "size":  13500300
+                  },
+                  {
+                      "path":  "Data/Movies/GC_Background.bik",
+                      "sha256":  "FD997A3B763C8A6E3A5655EAAA9D105B88471487EE639C71CFF23BC3D62E8ACB",
+                      "size":  149700
+                  },
+                  {
+                      "path":  "Data/Movies/Russian_VS_small.bik",
+                      "sha256":  "9DCA4A9DDBD3AB3A86DA2179F5B29E393208ECC05366C5E25965661ECFA9568A",
+                      "size":  4628
+                  },
+                  {
+                      "path":  "Data/Movies/VS_small.bik",
+                      "sha256":  "684E58F60A5AEDCBC1D6A5B94025AA9D795C4B47F0ADDFAFDAA0E929A64623FF",
+                      "size":  372752
+                  },
+                  {
+                      "path":  "Data/Scripts_backup/MultiplayerScripts.scb",
+                      "sha256":  "86D6BD295DD56DC17C6C1289F9A530506C755B0DBC3E868448D93DD468738AB6",
+                      "size":  10381
+                  },
+                  {
+                      "path":  "Data/Scripts_backup/Scripts.ini",
+                      "sha256":  "2C72D91A77929FD5F2B6F590B4AF5EF1C099379BF9C6E39B0F249022A54B7554",
+                      "size":  68743
+                  },
+                  {
+                      "path":  "Data/Scripts_backup/SkirmishScripts.scb",
+                      "sha256":  "8F93862B751F289B052206B87170CC840044CB66660FBF6AE30D5782C1D73776",
+                      "size":  2272629
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust00.tga",
+                      "sha256":  "D4B2FA073A52734658FED6B780DE379FE866B956AEC8C95525457232E7D1B636",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust01.tga",
+                      "sha256":  "67116BB0C18491CF403D5706E4D6C005D43EA77E034CB889D60465501D504156",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust02.tga",
+                      "sha256":  "2718869FFB24F789A912B5FE0DCD94067DB1A06AA144E1A1AC0D81CD6B5C8FBE",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust03.tga",
+                      "sha256":  "6E7C3733F937534800DFC1AC4632C34DD4C873D6D9E55F13DCEDF738462D470D",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust04.tga",
+                      "sha256":  "7123520DC1D22B0279E24F50F4DD5C62D54B2185883ACADFD723E19EDA7D5C0E",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust05.tga",
+                      "sha256":  "7A44D215AD75268319ABCEF7CD2AC89DFC68CF7A4FF090CB354DB287971764A4",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust06.tga",
+                      "sha256":  "C1FBA0EEF7D968BDD1866FDC13495E0C3EF5F5171F6A6C70F4E73E7097DC6D52",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust07.tga",
+                      "sha256":  "B84E11ADE33A67BCE27C7C2DFCBCC569045E41609332F6F62EF12C675DB7BAA8",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust08.tga",
+                      "sha256":  "A1E37542342ECB0D7C482512B3F98195B1F17706A0F1579221FA78F3644D64BA",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust09.tga",
+                      "sha256":  "48608DFF4B30B2B25A5FA0C450F744C56E37F007F01B351018C82DF7E7198EA4",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust10.tga",
+                      "sha256":  "C2E1C7D5594681269641E08442334EEE3D0DA26B7C385036427DD33AA56ECEDB",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust11.tga",
+                      "sha256":  "1BB9D5B5EDD128E315BBA2F24ED00BE12E4DF7CE8CA37F7C7D84EF666E8AC72C",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust12.tga",
+                      "sha256":  "DFA05CBCF7D32B8057BF57FA0C7B05E24839205845E66CE06D612130A3F31376",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust13.tga",
+                      "sha256":  "5BAA929913B5CE1A1CBEC97F6CD9090DFA3D78EBC0E000D1EE6B8E0F45591255",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust14.tga",
+                      "sha256":  "29C941490D668ADB8CFF8927CA5E6694847DFFC4198739E88956356E6F2A3094",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust15.tga",
+                      "sha256":  "F87ADDD5360EDC1BD5822BCC2818DDA27EB727054783B346DDBEA26B78E82FF2",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust16.tga",
+                      "sha256":  "90DEE0BB7198E675772D81E30327531F8BBB535D299B8DD613466C44CD7235F7",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust17.tga",
+                      "sha256":  "F053A13E73C8CE938938FEEA573141A0E22B50EEAEC7F101F4636004F8BA554F",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust18.tga",
+                      "sha256":  "C26F3A040E1284A99E06B18953DF40EFBEABE1E0947783C797B363364EBB99F1",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust19.tga",
+                      "sha256":  "04915F82F986D72F6C999583B957BB735BA221890BEC61AEEB1A16ABB1D4352E",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust20.tga",
+                      "sha256":  "1A27A58AF21B14B8DA96728BA62725626085F6B50399D99FF990FD2BCDE3E725",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust21.tga",
+                      "sha256":  "8C0E3D19126DA509F7CDEA23E98142B489479019095AE7CFC00024921523AD5F",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust22.tga",
+                      "sha256":  "FBDBEF23579E743B027CE6177E3E15EDD3DF2794AE49BFC6144C81B777D395A0",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust23.tga",
+                      "sha256":  "478D7D5E09A60624104647106B05C02D6831A68A7AA14590359D3D00FA02ACCC",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust24.tga",
+                      "sha256":  "E19606C3677D773C9F39681BC0A03C49376292D7F0BC5CE340CCAB19C1F09166",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust25.tga",
+                      "sha256":  "B29B4DF4052BFDE94CE82617F647C02E3864C1F730E9D91F880BB43BBB325F5E",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust26.tga",
+                      "sha256":  "4FD4406232083D148B97CB1DE257F5674023C5ECB92B4418291F3AB6667A8C69",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust27.tga",
+                      "sha256":  "BECBB96D56FB5A22BC809C2100EE7BEECAB9470593FEEC4BF82354D81AECCBC5",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust28.tga",
+                      "sha256":  "2F0F5C933FF40B9C959C484A317A2E0568392FB2347E76BDBAAC2E850E1DE642",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust29.tga",
+                      "sha256":  "7437ED2C75B3F791372ED914C692E0CB36387D4586089A818C9F33BE38A41C32",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust30.tga",
+                      "sha256":  "11A82A9B483DCF824E8E86997DECC89286E6CC5AF71624C1186A186AA5721A35",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "Data/WaterPlane/caust31.tga",
+                      "sha256":  "6B49361AC4C0709A3DBF15E3EC537AA616E0C324BFA6BC490D28CEE5C3FA7CD6",
+                      "size":  16428
+                  },
+                  {
+                      "path":  "MSS/mssa3d.m3d",
+                      "sha256":  "41CCD5E30475EF7B40E68AA8C5C0CE18E804179FCAA77BA42E6FFA4F438D9A24",
+                      "size":  83456
+                  },
+                  {
+                      "path":  "MSS/mssds3d.m3d",
+                      "sha256":  "A2926F4E2A094A99508C05ADAF86C5710AD3CFF8BBCF247821FEB0E6977F547C",
+                      "size":  70656
+                  },
+                  {
+                      "path":  "MSS/mssdsp.flt",
+                      "sha256":  "E035DB7C2A4A2378156F096A1450FAEC425FD8B89BFFB886F68C655480BFFF52",
+                      "size":  93696
+                  },
+                  {
+                      "path":  "MSS/mssdx7.m3d",
+                      "sha256":  "E6C928729DB1D7C62D684962F4ECFD6BB039504897AF53B72B2A66D32F1BC6B0",
+                      "size":  80896
+                  },
+                  {
+                      "path":  "MSS/msseax.m3d",
+                      "sha256":  "62E0E34435B9705EEDC73660E64564138D8276DCF7B08DFBAAC05C592B67E6D3",
+                      "size":  103424
+                  },
+                  {
+                      "path":  "MSS/mssmp3.asi",
+                      "sha256":  "121BE91FD21C80396CB5CC46C245D9B3F67A26F8CEC4D0EBD03F17CD13508B0D",
+                      "size":  125952
+                  },
+                  {
+                      "path":  "MSS/mssrsx.m3d",
+                      "sha256":  "F983C72977F19FB7BDFEAEC4DB1EE1E169A18CC58499452A5BAB9FA2447F68CE",
+                      "size":  354816
+                  },
+                  {
+                      "path":  "MSS/msssoft.m3d",
+                      "sha256":  "5DCBF188C30AE1AC6A3D5B7FAC4A25E831C9A495683B044F5141C4BDBC83F607",
+                      "size":  67072
+                  },
+                  {
+                      "path":  "MSS/mssvoice.asi",
+                      "sha256":  "72BAC1B0D0D3BFCC235A74C06C3FC62043F197A2BD8EBCF8A89652D78F23157B",
+                      "size":  197120
+                  },
+                  {
+                      "path":  "ZH_Generals/0!Russian.big",
+                      "sha256":  "C92336AA21BB10B66A66A7FC87B7447A276AF7F05DECE95F18E9B82B19C7DD42",
+                      "size":  4093
+                  },
+                  {
+                      "path":  "ZH_Generals/00Russian.big",
+                      "sha256":  "CB6D71011070D5E7561F054502C1DE002D926A5908E4BD009B43F82E5E4BA1CF",
+                      "size":  14472348
+                  },
+                  {
+                      "path":  "ZH_Generals/Audio.big",
+                      "sha256":  "D522DF264149E3E27FD46F027548CC38BD60614A43666555219B7B1D45FB3BAD",
+                      "size":  127940044
+                  },
+                  {
+                      "path":  "ZH_Generals/AudioEnglish.big",
+                      "sha256":  "4D999F3C5080CAC80B981AF667B08998E097CA8A671F9DC9912E8984446E483C",
+                      "size":  27141228
+                  },
+                  {
+                      "path":  "ZH_Generals/English.big",
+                      "sha256":  "218440F15BD2F718C6897F631EEACB8A42378679BCC0A6AA8A9CF83D0798F543",
+                      "size":  2774948
+                  },
+                  {
+                      "path":  "ZH_Generals/gensec.big",
+                      "sha256":  "99C6F200392488AEACE0ECF7A0833C9426F068B698B5FB3E70ECD1B0D410913F",
+                      "size":  787464
+                  },
+                  {
+                      "path":  "ZH_Generals/INI.big",
+                      "sha256":  "BFF8D621088B25FD8B041C8ACCA020A020FABC66F972AB2BD131FC67D905A72C",
+                      "size":  7607479
+                  },
+                  {
+                      "path":  "ZH_Generals/maps.big",
+                      "sha256":  "8A241DF0C87EA47F6AD992984EA73DABF4F2AC5F96F8924F30BB0BF5FC4AC4D1",
+                      "size":  23554152
+                  },
+                  {
+                      "path":  "ZH_Generals/Music.big",
+                      "sha256":  "C1E162B8A7575D98D9E20C7EF582E3EDC96B35E3D071D821B01C5426D3C55450",
+                      "size":  158818808
+                  },
+                  {
+                      "path":  "ZH_Generals/Patch.big",
+                      "sha256":  "28DC194412F96DC1F66412430CF74F2D89AD0CDABF70D2C8D1179D8E51743494",
+                      "size":  1462590
+                  },
+                  {
+                      "path":  "ZH_Generals/shaders.big",
+                      "sha256":  "B982D3A99C8FAE32A6D07AB0994274C1754A0FB08F69646F96D698B3986FE2A5",
+                      "size":  1200
+                  },
+                  {
+                      "path":  "ZH_Generals/Speech.big",
+                      "sha256":  "5106E92A91B1159FD861D5E4475BEB6E7E05B0D5AC43D65520E02D89E39E33D4",
+                      "size":  13479230
+                  },
+                  {
+                      "path":  "ZH_Generals/SpeechEnglish.big",
+                      "sha256":  "FAEEC385341A742597373DF893C5145866591F13BFEF00E71AAA818D32855C58",
+                      "size":  66885571
+                  },
+                  {
+                      "path":  "ZH_Generals/Terrain.big",
+                      "sha256":  "4C203B31CCBF7F4A41CA0288D3E782A356A0F75F3315C05A83D7364E19F86F71",
+                      "size":  48342856
+                  },
+                  {
+                      "path":  "ZH_Generals/Textures.big",
+                      "sha256":  "1303E92C57C9CF4E24BF85B342BD58799924565796F3A4AEF65DD4A9967AAD5B",
+                      "size":  333031108
+                  },
+                  {
+                      "path":  "ZH_Generals/W3D.big",
+                      "sha256":  "87727B698089CDC32BC378B1746BF315C2A920D5DF33CACE0D7085E027B67D36",
+                      "size":  184549391
+                  },
+                  {
+                      "path":  "ZH_Generals/Window.big",
+                      "sha256":  "344F830CE00EABC247524B5E8B1305F10FE8C742A667E238D3A9C1C63FBE6479",
+                      "size":  7962700
+                  },
+                  {
+                      "path":  "cco-https-release.txt",
+                      "sha256":  "A8DA8C113610888327F9ED1430B7377C138504379FADFBEC7CC08D0D58ED2E3A",
+                      "size":  30
+                  }
+              ],
+    "sequence":  1,
+    "release":  "0.9.3-public-test"
+}
