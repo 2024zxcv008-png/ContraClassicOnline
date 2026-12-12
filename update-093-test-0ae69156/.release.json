@@ -1,0 +1,11 @@
+{
+    "files":  [
+                  {
+                      "path":  "version.txt",
+                      "sha256":  "11AB946D4A2513A69F7BAD8C2D5A9AB7C8F69C5E560DDB5AE8921AD630AED42F",
+                      "size":  20
+                  }
+              ],
+    "sequence":  1,
+    "release":  "0.9.3-https-test"
+}
